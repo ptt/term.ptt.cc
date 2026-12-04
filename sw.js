@@ -1,4 +1,4 @@
-const CACHE_NAME = 'app-c782dff8';
+const CACHE_NAME = 'app-d771c5a7';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
